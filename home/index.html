@@ -1,34 +1,30 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="Gabrielle Angela Veridiano">
   <title>Gab's Personal Profile</title>
-  <link rel="stylesheet" href="css/style.css?version=0.1">
+  <link rel="stylesheet" href="css/style.css?version=0.3">
 </head>
 <body>
 
-<h1>Vue Example</h1>
+  <div id="app" class="vue-demo">
+    <h1>Vue Example</h1>
+    <p v-pre>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+    <div class="vue-message">{{ message }}</div>
 
-<p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
-
-<div id="app">
-  {{ message }}
-</div>
-
-<h1>Example 'v-for' to create images and text</h1>
-<p>The 'v-for' directive is used to create images and text based on the 'manyFoods' array in the Vue instance.</p>
-
-<div id="app">
-  <div>
-    <figure v-for="x in manyFoods">
-      <img v-bind:src="x.url">
-      <figcaption>{{ x.name }}</figcaption>
-    </figure>
+    <h1>Example 'v-for' to create images and text</h1>
+    <p>The 'v-for' directive is used to create images and text based on the 'manyFoods' array in the Vue instance.</p>
+    <div class="food-list">
+      <figure v-for="x in manyFoods" :key="x.name">
+        <img v-bind:src="x.url" :alt="x.name">
+        <figcaption>{{ x.name }}</figcaption>
+      </figure>
+    </div>
   </div>
 
-<header class="topbar" id="header">
+  <header class="topbar" id="header">
     <div class="container topbar-inner">
       <a href="#top" class="brand">Gab</a>
       <nav id="navigation" aria-label="Page sections">
@@ -138,6 +134,7 @@
       </div>
     </section>
 
+
   </main>
 
   <button class="to-top" id="toTop" type="button" aria-label="Back to top">&uarr;</button>
@@ -147,9 +144,8 @@
     <p></p>
   </div>
 
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-<script src="js/vue.js"></script>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="js/vue.js"></script>
 
 </body>
 </html>
-
