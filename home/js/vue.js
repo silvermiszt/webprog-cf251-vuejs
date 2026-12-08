@@ -1,16 +1,7 @@
 const app = Vue.createApp({
-   data() {
+  data() {
     return {
-     message: "CSS and Javascript in their own folders/files"
-    }
-   }
-  })
-  
-  app.mount('#app')
-
-const app = Vue.createApp({
-   data() {
-    return {
+      message: "CSS and Javascript in their own folders/files",
       manyFoods: [
         {name: 'Burrito', url: 'img_burrito.svg'},
         {name: 'Salad', url: 'img_salad.svg'},
@@ -21,10 +12,10 @@ const app = Vue.createApp({
         {name: 'Rice', url: 'img_rice.svg'}
       ]
     }
-   }
-  })
-  
-  app.mount('#app')
+  }
+})
+
+app.mount('#app')
 
 const themeToggle = document.getElementById('themeToggle');
 
